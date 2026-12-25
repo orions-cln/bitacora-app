@@ -1,7 +1,7 @@
 {
- "codigo": 5,
- "nombre": "1.4",
- "apk": "Nexo-1.4.apk",
- "sha256": "0cfaab5d92911498441435b9309e8c3247798a97190bc1e34205fe2d8d827d4d",
- "cambios": "Nuevo nombre, colores e ícono, más widgets, calendario sin repetidos y movimientos de Mercado Pago por confirmar."
+ "codigo": 6,
+ "nombre": "1.5",
+ "apk": "Nexo-1.5.apk",
+ "sha256": "605d07d305452f5814baac6d427f4fd50404e89f0209b81447b819ec5bfd624f",
+ "cambios": "Ícono centrado y notificación cuando haya una versión nueva o novedades de Nexo."
 }
