@@ -1,7 +1,7 @@
 {
- "codigo": 7,
- "nombre": "1.6",
- "apk": "Nexo-1.6.apk",
- "sha256": "25a1ce5a95e23526cf6721143e8ce7a4334d187a62981dd612cd04f3f2ae7b62",
- "cambios": "Gym completo con rutinas, series y medidas; un apartado por área; recordatorios que se repiten; widgets nuevos; sonidos leves y mayor rapidez."
+ "codigo": 8,
+ "nombre": "1.7",
+ "apk": "Nexo-1.7.apk",
+ "sha256": "2dd507b4a007dda3dbefe4dcd95bf40b39efb59b4160380fc69b1b52b37b40e0",
+ "cambios": "Copia cifrada en la nube, opcional, para ver y organizar tus datos en la laptop. Se activa en Ajustes, en Nube."
 }
