@@ -1,7 +1,7 @@
 {
- "codigo": 6,
- "nombre": "1.5",
- "apk": "Nexo-1.5.apk",
- "sha256": "605d07d305452f5814baac6d427f4fd50404e89f0209b81447b819ec5bfd624f",
- "cambios": "Ícono centrado y notificación cuando haya una versión nueva o novedades de Nexo."
+ "codigo": 7,
+ "nombre": "1.6",
+ "apk": "Nexo-1.6.apk",
+ "sha256": "25a1ce5a95e23526cf6721143e8ce7a4334d187a62981dd612cd04f3f2ae7b62",
+ "cambios": "Gym completo con rutinas, series y medidas; un apartado por área; recordatorios que se repiten; widgets nuevos; sonidos leves y mayor rapidez."
 }
