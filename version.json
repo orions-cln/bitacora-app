@@ -1,12 +1,7 @@
 {
- "codigo": 10,
- "nombre": "1.9",
- "apk": "Nexo-1.9.apk",
- "sha256": "95aea38d3f184a051fff89a35a55942a798dc8b876e22ab57b8f9524a235cf9c",
- "cambios": "Escribe “mañana pierna” y Nexo aparta el día, te avisa y te propone una rutina con máquinas. También puedes apuntar tu semana en Gym.",
- "novedad": {
-  "id": "1798400404",
-  "titulo": "Aparta tus días de gym",
-  "texto": "Escribe “mañana pierna” o “el jueves brazo y pecho”. Nexo te avisa ese día y te propone una rutina con máquinas."
- }
+ "codigo": 11,
+ "nombre": "1.9.1",
+ "apk": "Nexo-1.9.1.apk",
+ "sha256": "c25222fe76b01bfb6197bc98a1e4ebb1846d7d9088565f6e0fb1d675bdb460fb",
+ "cambios": "Nexo busca y descarga versiones también con datos móviles, y te dice qué pasó si no puede."
 }
