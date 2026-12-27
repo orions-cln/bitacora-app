@@ -1,7 +1,12 @@
 {
- "codigo": 8,
- "nombre": "1.7",
- "apk": "Nexo-1.7.apk",
- "sha256": "2dd507b4a007dda3dbefe4dcd95bf40b39efb59b4160380fc69b1b52b37b40e0",
- "cambios": "Copia cifrada en la nube, opcional, para ver y organizar tus datos en la laptop. Se activa en Ajustes, en Nube."
+ "codigo": 9,
+ "nombre": "1.8",
+ "apk": "Nexo-1.8.apk",
+ "sha256": "69bf4d084b0e5c68fa20f185df3bbe49f887067991442389b4c08482b9718b1b",
+ "cambios": "Registra tu entreno en un solo mensaje o serie por serie desde un widget nuevo. Peso por lado con su total. Los avisos suenan y vibran.",
+ "novedad": {
+  "id": "1798399991",
+  "titulo": "Entrena sin abrir Nexo",
+  "texto": "Agrega el widget Entreno serie por serie desde Espacios. Lo que escribas en una nota también llega a Entrenos y Avance."
+ }
 }
