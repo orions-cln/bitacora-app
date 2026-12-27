@@ -1,12 +1,12 @@
 {
- "codigo": 9,
- "nombre": "1.8",
- "apk": "Nexo-1.8.apk",
- "sha256": "69bf4d084b0e5c68fa20f185df3bbe49f887067991442389b4c08482b9718b1b",
- "cambios": "Registra tu entreno en un solo mensaje o serie por serie desde un widget nuevo. Peso por lado con su total. Los avisos suenan y vibran.",
+ "codigo": 10,
+ "nombre": "1.9",
+ "apk": "Nexo-1.9.apk",
+ "sha256": "95aea38d3f184a051fff89a35a55942a798dc8b876e22ab57b8f9524a235cf9c",
+ "cambios": "Escribe “mañana pierna” y Nexo aparta el día, te avisa y te propone una rutina con máquinas. También puedes apuntar tu semana en Gym.",
  "novedad": {
-  "id": "1798399991",
-  "titulo": "Entrena sin abrir Nexo",
-  "texto": "Agrega el widget Entreno serie por serie desde Espacios. Lo que escribas en una nota también llega a Entrenos y Avance."
+  "id": "1798400404",
+  "titulo": "Aparta tus días de gym",
+  "texto": "Escribe “mañana pierna” o “el jueves brazo y pecho”. Nexo te avisa ese día y te propone una rutina con máquinas."
  }
 }
