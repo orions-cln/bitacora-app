@@ -1,7 +1,7 @@
 {
- "codigo": 11,
- "nombre": "1.9.1",
- "apk": "Nexo-1.9.1.apk",
- "sha256": "c25222fe76b01bfb6197bc98a1e4ebb1846d7d9088565f6e0fb1d675bdb460fb",
- "cambios": "Nexo busca y descarga versiones también con datos móviles, y te dice qué pasó si no puede."
+ "codigo": 12,
+ "nombre": "1.10",
+ "apk": "Nexo-1.10.apk",
+ "sha256": "a8d33c216e742367002c4be8d0692486964bf11c55253c6ef03b3500b3e65821",
+ "cambios": "Finanzas tiene una tabla de deudas: pega tu lista, registra abonos y mira qué pago sigue."
 }
