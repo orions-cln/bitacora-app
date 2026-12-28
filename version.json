@@ -1,7 +1,12 @@
 {
- "codigo": 12,
- "nombre": "1.10",
- "apk": "Nexo-1.10.apk",
- "sha256": "a8d33c216e742367002c4be8d0692486964bf11c55253c6ef03b3500b3e65821",
- "cambios": "Finanzas tiene una tabla de deudas: pega tu lista, registra abonos y mira qué pago sigue."
+ "codigo": 13,
+ "nombre": "1.11",
+ "apk": "Nexo-1.11.apk",
+ "sha256": "8d6a52b9ba9ece536577279529798ef0f9cceac91671052effcdb53b1836047e",
+ "cambios": "Widget de deudas para tu pantalla de inicio: total, próximos pagos y casilla para marcarlos.",
+ "novedad": {
+  "id": "1798486946",
+  "titulo": "Widget de deudas",
+  "texto": "Agrégalo en Espacios, Widgets, Deudas. Marca un pago sin abrir Nexo."
+ }
 }
